@@ -1,3 +1,3 @@
 cdn.md
 
-https://cdn.jsdmirror.cn/
+https://cdn.jsdmirror.com/
