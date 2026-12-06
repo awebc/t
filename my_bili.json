@@ -24,6 +24,13 @@
         {
             "type_name": "老黄",
             "type_id": "老黄游钓中国"
+        },        
+{
+            "type_name": "郭麒麟",
+            "type_id": "郭麒麟"
+        },{
+            "type_name": "曹云金",
+            "type_id": "曹云金"
         },
         {
             "type_name": "解说",
@@ -69,10 +76,7 @@
             "type_name": "二十四史",
             "type_id": "二十四史"
         },
-        {
-            "type_name": "明朝",
-            "type_id": "明朝那些事儿"
-        },
+        
         {
             "type_name": "张至顺",
             "type_id": "张至顺"
@@ -110,10 +114,7 @@
             "type_name": "起号",
             "type_id": "起号"
         },
-        {
-            "type_name": "单田芳",
-            "type_id": "单田芳"
-        },
+        
         {
             "type_name": "美食",
             "type_id": "美食"
