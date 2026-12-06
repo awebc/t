@@ -18,6 +18,10 @@
             "type_id": "于谦相声"
         },
         {
+            "type_name": 八字",
+            "type_id": "八字"
+        },
+        {
             "type_name": "老黄",
             "type_id": "老黄游钓中国"
         },
@@ -81,10 +85,7 @@
             "type_name": "五禽戏",
             "type_id": "五禽戏"
         },
-        {
-            "type_name": 八字",
-            "type_id": "八字"
-        },
+        
         {
             "type_name": "曾国藩",
             "type_id": "曾国藩"
