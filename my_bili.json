@@ -48,9 +48,12 @@
         },
         {
             "type_name": "中医",
-            "type_id": "中医 伤寒论"
+            "type_id": "中医"
         },
-        
+        {
+            "type_name": "伤寒论",
+            "type_id": "伤寒论"
+        },
         {
             "type_name": "张雪峰",
             "type_id": "张雪峰"
